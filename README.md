@@ -289,4 +289,4 @@ ISC
 
 ## 👨‍💻 Author
 
-Product Hunter Team
+Furkan Çakıcı
