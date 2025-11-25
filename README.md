@@ -1,4 +1,4 @@
-# Product Hunter API - Backend Boilerplate
+# Node.js API Boilerplate
 
 Enterprise-grade Node.js backend boilerplate with TypeScript, Express, Prisma, and comprehensive error handling.
 
